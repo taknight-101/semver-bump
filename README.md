@@ -1,3 +1,4 @@
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/18720/badge)](https://www.bestpractices.dev/projects/18720)
 # semver-bump
 
 A tiny, dependency-free command-line tool for bumping
